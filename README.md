@@ -5,6 +5,7 @@ A project repository for SmartThermostat.
 ## Project Structure
 
 - `LICENSE`
+- `README.md`
 - `SmartThermostat.py`
 - `furry/`
 - `fury/`
